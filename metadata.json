@@ -1,0 +1,6 @@
+{
+  "name": "SHINJUKU 1v3",
+  "description": "2D pixel-art anime game featuring multi-layer parallax city background, custom JUS sprite sheet picker with automatic background removal & connected components detection, IndexedDB asset storage, and smooth Gojo controls with Infinity block aura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
